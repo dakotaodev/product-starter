@@ -54,7 +54,12 @@ if (action === "stop") {
   run("stop", "--project-id", id);
   process.exit(0);
 }
-if (action === "setup") run("start");
+if (action === "setup")
+  run(
+    "start",
+    "--exclude",
+    "realtime,storage-api,imgproxy,studio,mailpit,edge-runtime,logflare,vector,supavisor",
+  );
 if (action === "reset") run("db", "reset", "--local");
 if (action === "types") {
   const types = capture(
