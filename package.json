@@ -1,0 +1,46 @@
+{
+  "name": "product-starter",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "type": "module",
+  "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.120.1",
+    "clsx": "^2.1.1",
+    "next": "16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "^3.7.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.5.3",
+    "prettier": "^3.10.3",
+    "supabase": "^2.122.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12"
+  },
+  "scripts": {
+    "setup": "pnpm install --frozen-lockfile && node scripts/local.mjs setup",
+    "dev": "node scripts/local.mjs dev",
+    "build": "next build --webpack",
+    "start": "next start",
+    "db:reset": "node scripts/local.mjs reset",
+    "db:seed": "node scripts/local.mjs seed",
+    "db:types": "node scripts/local.mjs types",
+    "db:stop": "node scripts/local.mjs stop",
+    "check": "prettier --check . && eslint . && next typegen && tsc --noEmit",
+    "test": "vitest run tests/title.test.ts tests/policies.test.ts",
+    "test:integration": "vitest run tests/api.test.ts",
+    "test:e2e": "playwright test",
+    "verify": "pnpm check && pnpm test && pnpm test:integration && pnpm build && pnpm test:e2e"
+  }
+}

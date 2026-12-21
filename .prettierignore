@@ -1,0 +1,7 @@
+pnpm-lock.yaml
+.next
+supabase
+next-env.d.ts
+lib/database.types.ts
+playwright-report
+test-results
