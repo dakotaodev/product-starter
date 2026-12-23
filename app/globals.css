@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@theme {
+  --color-card: white;
+  --color-foreground: #182d34;
+  --color-input: #b6c8c9;
+  --color-ring: #0e766b;
+}
+body {
+  @apply bg-slate-50 text-foreground;
+}
+h1 {
+  @apply text-3xl font-semibold tracking-tight;
+}
+button {
+  @apply rounded-lg bg-teal-800 text-white px-4 py-2 text-sm font-semibold cursor-pointer hover:bg-teal-900 disabled:opacity-50;
+}
+form {
+  @apply grid gap-4;
+}
+label {
+  @apply grid gap-2 text-sm font-medium;
+}
