@@ -1,0 +1,10 @@
+{
+  "id": "alg-confusion-hs256",
+  "description": "RS256->HS256 confusion: header says HS256, HMAC signature over the RSA public key",
+  "category": "reject",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6ImF0K2p3dCIsImtpZCI6InRlc3Qta2V5LTEifQ.eyJzdWIiOiJ1c2VyLTEyMyIsInRlbmFudF9pZCI6InRlbmFudC1hY21lIiwic2NvcGUiOiJvcmRlcnM6cmVhZCBvcmRlcnM6d3JpdGUiLCJyb2xlIjoibWVtYmVyIiwidmVyIjoxLCJpc3MiOiJodHRwczovL2F1dGgudGVzdC5leGFtcGxlLmNvbSIsImF1ZCI6ImFwaS50ZXN0LmV4YW1wbGUuY29tIiwiaWF0IjoxNzAwMDAwMDAwLCJleHAiOjQxMDI0NDQ4MDAsIm5iZiI6MTcwMDAwMDAwMCwianRpIjoiY29uZnVzaW9uLTEifQ.8c_m2eFY5uFzYinKPzyAbSyDJ5BjWZFs9bVr3cbTVkM",
+  "expected": "reject",
+  "expected_reason": "HS256 is not in the pinned alg allowlist",
+  "pipeline_step": "alg allowlist",
+  "notes": "A verifier that reads alg from the header would ACCEPT this token"
+}

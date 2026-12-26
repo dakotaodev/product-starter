@@ -1,0 +1,10 @@
+{
+  "id": "bad-signature",
+  "description": "Valid header and payload, tampered signature bytes",
+  "category": "reject",
+  "token": "eyJhbGciOiJSUzI1NiIsImtpZCI6InRlc3Qta2V5LTEiLCJ0eXAiOiJhdCtqd3QifQ.eyJzdWIiOiJ1c2VyLTEyMyIsInRlbmFudF9pZCI6InRlbmFudC1hY21lIiwic2NvcGUiOiJvcmRlcnM6cmVhZCBvcmRlcnM6d3JpdGUiLCJyb2xlIjoibWVtYmVyIiwidmVyIjoxLCJpc3MiOiJodHRwczovL2F1dGgudGVzdC5leGFtcGxlLmNvbSIsImF1ZCI6ImFwaS50ZXN0LmV4YW1wbGUuY29tIiwiaWF0IjoxNzAwMDAwMDAwLCJleHAiOjQxMDI0NDQ4MDAsIm5iZiI6MTcwMDAwMDAwMCwianRpIjoidi1iYXNpYyJ9.APxSsM6Kcm86_eUAZyL3-6tUPYos9kw228eKdU-huzyPKZtwA2oy5_WnTTkqyS3LIf5dFHU3s9Id0J_1dshqwvJsb3ndyYeemmPD5hZrH3UUQOi2at7xBG2ALiinrvIxDPwx7JlQWkCLEXyGIWFZ6YCDuk4xJnjxz415ZIX4q52OkQnQNSoCcFOUxxAgMTz4kG-KOv5ulLOH9fGk9WWjFmEMFu0wojhPSmSZKb7HeLY57CS6n2HLvF68fBB5TswXlQTOHsMFE7HsWStTljLvBCD2g0aaymFMd7f6FwPcvDoOVVRgOSYYOFgv6EB3znKDdjangwY3irjMfKkiH2EZjA",
+  "expected": "reject",
+  "expected_reason": "signature verification failed",
+  "pipeline_step": "signature",
+  "notes": ""
+}

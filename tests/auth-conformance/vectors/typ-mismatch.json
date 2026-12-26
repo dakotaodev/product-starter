@@ -1,0 +1,10 @@
+{
+  "id": "typ-mismatch",
+  "description": "Signed as an ID token (typ: id_token+jwt) presented where an access token is required",
+  "category": "reject",
+  "token": "eyJhbGciOiJSUzI1NiIsImtpZCI6InRlc3Qta2V5LTEiLCJ0eXAiOiJpZF90b2tlbitqd3QifQ.eyJzdWIiOiJ1c2VyLTEyMyIsInRlbmFudF9pZCI6InRlbmFudC1hY21lIiwic2NvcGUiOiJvcmRlcnM6cmVhZCBvcmRlcnM6d3JpdGUiLCJyb2xlIjoibWVtYmVyIiwidmVyIjoxLCJpc3MiOiJodHRwczovL2F1dGgudGVzdC5leGFtcGxlLmNvbSIsImF1ZCI6ImFwaS50ZXN0LmV4YW1wbGUuY29tIiwiaWF0IjoxNzAwMDAwMDAwLCJleHAiOjQxMDI0NDQ4MDAsIm5iZiI6MTcwMDAwMDAwMCwianRpIjoieC10eXAifQ.r7QJhVJYrR6vycAgCUIKAwqbqvPOVUlCsul7U8P2W8IGSM3Owxzg1IzRINFVS0U1Bp0emP0F79DOXQNRQoo4PWJgK9RpGd3fXMI6tZ5ZR83Apf_T03jOmJ809MAoHLhN10HQN5ag4jjc-MdqPgM-HSuPM5cpmVD8edL7WVoQdxawxZV1rYdzfKFQ_Ky18-7qdr5m-nEPm_6JOe1abXgyaPy7QtPJzEs3dgKH4EDKjsEh6fbS-JgahcDon6NCGDRU8s2ScC7ZFoM4V3wA7QTQW2YirktNY6LTHvFEsml8BBTStjFz8y_S4yLWxHxQ4GC3DpcJd4EmIBDh9FrgKq9vhQ",
+  "expected": "reject",
+  "expected_reason": "typ does not match expected access-token type (RFC 9068)",
+  "pipeline_step": "typ check",
+  "notes": ""
+}

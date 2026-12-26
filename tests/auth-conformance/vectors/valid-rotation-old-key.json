@@ -1,0 +1,10 @@
+{
+  "id": "valid-rotation-old-key",
+  "description": "Signed by the OLD key (kid test-key-2) still published in JWKS during rotation overlap",
+  "category": "accept",
+  "token": "eyJhbGciOiJSUzI1NiIsImtpZCI6InRlc3Qta2V5LTIiLCJ0eXAiOiJhdCtqd3QifQ.eyJzdWIiOiJ1c2VyLTEyMyIsInRlbmFudF9pZCI6InRlbmFudC1hY21lIiwic2NvcGUiOiJvcmRlcnM6cmVhZCBvcmRlcnM6d3JpdGUiLCJyb2xlIjoibWVtYmVyIiwidmVyIjoxLCJpc3MiOiJodHRwczovL2F1dGgudGVzdC5leGFtcGxlLmNvbSIsImF1ZCI6ImFwaS50ZXN0LmV4YW1wbGUuY29tIiwiaWF0IjoxNzAwMDAwMDAwLCJleHAiOjQxMDI0NDQ4MDAsIm5iZiI6MTcwMDAwMDAwMCwianRpIjoidi1yb3QifQ.eEqVqYOO7jlKlu5ui4rNSg2sAuEImiXvUsflYYQVROFrx0EFh35IrPzwJsNWU5NF9X5Jfz7hB1M4rysfmhFJuonPkL7EFAvCKSKnSm5eGH5_BLYOiLjPv4qxWgxjBTENsGzDo1ZvtFgr6d3LDhXtrHcf27plJ9Ykv8bDZ6PCyKo_py5FnWODZZj_hNqtG2h1H_egT-ly-m7Pya4PiwRO5zJiu8JcEF0jHmXOj05OgvQZ2kh2OTBhhXa0nYYEZdblriPOWLD2W63m5ROFPp_iep-7Tdi8amzbwxAZewCQz-l49PdrrnMA9dW4ftFkIf4ivD-r6gK6YydW6UYxQrqWdQ",
+  "expected": "accept",
+  "expected_reason": "rotation overlap: retired signing key remains a valid verification key",
+  "pipeline_step": "kid lookup",
+  "notes": "Guards the publish-before-sign rotation contract"
+}

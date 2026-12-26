@@ -1,0 +1,10 @@
+{
+  "id": "unknown-iss",
+  "description": "Correctly signed by our key, but iss is not in the allowlist",
+  "category": "reject",
+  "token": "eyJhbGciOiJSUzI1NiIsImtpZCI6InRlc3Qta2V5LTEiLCJ0eXAiOiJhdCtqd3QifQ.eyJzdWIiOiJ1c2VyLTEyMyIsInRlbmFudF9pZCI6InRlbmFudC1hY21lIiwic2NvcGUiOiJvcmRlcnM6cmVhZCBvcmRlcnM6d3JpdGUiLCJyb2xlIjoibWVtYmVyIiwidmVyIjoxLCJpc3MiOiJodHRwczovL2V2aWwuZXhhbXBsZS5jb20iLCJhdWQiOiJhcGkudGVzdC5leGFtcGxlLmNvbSIsImlhdCI6MTcwMDAwMDAwMCwiZXhwIjo0MTAyNDQ0ODAwLCJuYmYiOjE3MDAwMDAwMDAsImp0aSI6IngtaXNzIn0.ylbJsPTnWEKfjcU_SR-amNgl6P7b7GruZ2LfdZVCT-isyCeQ0eFZzln3Xe1qOYAu_n-MjyakYJCaCJCdlKoOa-gx8zBxPdNmIt134HAtU_SLwFZ9CKBH11lKJayB_pvoeMgP7wfEE-Xt5WfqbMBnvj7AqlAA7GuRhuMksMxEVfdYtSf7dMc3FMeAxcuEE7HvPHWGmlY_60BBRlqSVEynYNxbESjmA2sL1pmsLGzOEZLkRAb5ex8Nh_0S1KYpa4X6SS-egGtk0GfTkqEsYcF4GelEAa_Df0vXE5NCVdabdiyIlXJezGGjnLZGla-n4FjwF8c7VUXaQSPxd_qEBfYY5Q",
+  "expected": "reject",
+  "expected_reason": "issuer not in allowlist",
+  "pipeline_step": "iss allowlist",
+  "notes": "The harness must reject BEFORE any JWKS lookup keyed off the token's iss"
+}

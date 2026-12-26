@@ -1,0 +1,23 @@
+{
+  "$comment": "Conformance harness configuration. The harness must read issuers/jwks/keys ONLY from this file and the pinned jwks.json — never from any value inside the token.",
+  "issuers": [
+    {
+      "iss": "https://auth.test.example.com",
+      "jwks": "./jwks.json",
+      "algs": ["RS256"]
+    }
+  ],
+  "expected_aud": "api.test.example.com",
+  "expected_typ": "at+jwt",
+  "clock_skew_seconds": 30,
+  "max_token_lifetime_seconds": 86400,
+  "ver_store": {
+    "user-123": 1
+  },
+  "kid_refresh": {
+    "$comment": "On unknown kid: refresh JWKS at most once per window, then reject",
+    "max_refreshes_per_window": 1,
+    "window_seconds": 60
+  },
+  "required_claims": ["iss", "sub", "aud", "exp", "iat", "nbf", "jti"]
+}

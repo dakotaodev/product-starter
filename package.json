@@ -38,7 +38,7 @@
     "db:types": "node scripts/local.mjs types",
     "db:stop": "node scripts/local.mjs stop",
     "check": "prettier --check . && eslint . && next typegen && tsc --noEmit",
-    "test": "vitest run tests/title.test.ts tests/policies.test.ts",
+    "test": "vitest run tests/title.test.ts tests/policies.test.ts tests/jwt-conformance.test.ts",
     "test:integration": "vitest run tests/api.test.ts",
     "test:e2e": "playwright test",
     "verify": "pnpm check && pnpm test && pnpm test:integration && pnpm build && pnpm test:e2e"
