@@ -1,4 +1,4 @@
-import { createPublicKey, createVerify } from "node:crypto";
+import { createPublicKey, createSign, createVerify } from "node:crypto";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { expect, it } from "vitest";
@@ -109,9 +109,17 @@ function verify(token: string): {
     if (!(claim in claims)) return { accept: false, step: "required claims" };
   if (typeof claims.exp !== "number" || claims.exp <= now - skew)
     return { accept: false, step: "exp/nbf/iat" };
-  if (typeof claims.nbf === "number" && claims.nbf > now + skew)
+  if (
+    typeof claims.nbf !== "number" ||
+    !Number.isFinite(claims.nbf) ||
+    claims.nbf > now + skew
+  )
     return { accept: false, step: "exp/nbf/iat" };
-  if (typeof claims.iat === "number" && claims.iat > now + skew)
+  if (
+    typeof claims.iat !== "number" ||
+    !Number.isFinite(claims.iat) ||
+    claims.iat > now + skew
+  )
     return { accept: false, step: "exp/nbf/iat" };
 
   // Step 7: token type must match the expected access-token profile (RFC 9068).
@@ -176,4 +184,24 @@ it("accepts a rotation-overlap token signed by the retired key", () => {
   expect(result.accept).toBe(true);
   // The header's kid is the OLD key: publish-before-sign rotation contract.
   expect(decode(vector!.token.split(".")[0]).kid).toBe("test-key-2");
+});
+
+it("rejects non-numeric and non-finite nbf and iat timestamps", () => {
+  const vector = vectors.find((v) => v.id === "valid-basic")!;
+  const [header, payload] = vector.token.split(".");
+  const key = readFileSync("tests/auth-conformance/keys/test-key-1.pem");
+  for (const claim of ["nbf", "iat"]) {
+    for (const value of [null, "1700000000", "__nonfinite__"]) {
+      const claims = { ...decode(payload), [claim]: value };
+      const json = JSON.stringify(claims).replace('"__nonfinite__"', "1e400");
+      const input = `${header}.${Buffer.from(json).toString("base64url")}`;
+      const signature = createSign("RSA-SHA256")
+        .update(input)
+        .sign(key, "base64url");
+      expect(verify(`${input}.${signature}`)).toEqual({
+        accept: false,
+        step: "exp/nbf/iat",
+      });
+    }
+  }
 });

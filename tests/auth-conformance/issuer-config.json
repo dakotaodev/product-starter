@@ -10,7 +10,6 @@
   "expected_aud": "api.test.example.com",
   "expected_typ": "at+jwt",
   "clock_skew_seconds": 30,
-  "max_token_lifetime_seconds": 86400,
   "ver_store": {
     "user-123": 1
   },

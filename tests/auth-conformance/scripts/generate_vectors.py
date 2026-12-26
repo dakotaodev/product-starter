@@ -258,11 +258,15 @@ def main():
     ap.add_argument("--out", type=Path, default=None)
     args = ap.parse_args()
 
+    if args.now_relative and (args.out is None or args.out.resolve() == HERE):
+        ap.error("--now-relative requires --out pointing to a separate directory")
+
     keys = ensure_keys()
     jwks = build_jwks(keys)
     vectors = build_vectors(keys, now_relative=args.now_relative)
 
     out_root = args.out or HERE
+    out_root.mkdir(parents=True, exist_ok=True)
     (out_root / "jwks.json").write_text(json.dumps(jwks, indent=2) + "\n")
     vdir = out_root / "vectors"
     vdir.mkdir(parents=True, exist_ok=True)

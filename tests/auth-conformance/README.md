@@ -36,6 +36,7 @@ auth-conformance/
 
 Vectors are **timeless**: accept tokens carry `exp` = 2100-01-01, reject tokens use fixed
 timestamps — the fixtures never go stale and work as static files in every language's suite.
+This fixture profile deliberately does not enforce a maximum token lifetime.
 
 ## The harness contract
 
@@ -76,11 +77,12 @@ implement them explicitly.
 ```bash
 pip install pyjwt cryptography
 python3 scripts/generate_vectors.py                # timeless set (committed)
-python3 scripts/generate_vectors.py --now-relative # integration variant, 1h windows
+python3 scripts/generate_vectors.py --now-relative --out /tmp/auth-integration # 1h windows
 ```
 
 The script is deterministic: it reuses the committed keys, so regenerated tokens are
-byte-identical for the timeless set.
+byte-identical for the timeless set. The relative variant requires a separate output
+directory so it cannot overwrite the committed timeless fixtures.
 
 ## Notes
 
