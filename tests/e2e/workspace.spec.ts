@@ -10,7 +10,9 @@ test("private dashboard, validation, persistence and sign out", async ({
   const input = page.getByLabel("Note title");
   await input.fill("   ");
   await page.getByText("Add note").click();
-  await expect(page.getByRole("status")).toContainText("Enter a title");
+  await expect(page.locator('form span[role="status"]')).toContainText(
+    "Enter a title",
+  );
   const title = "Release " + Date.now();
   await input.fill(title);
   await page.getByText("Add note").click();

@@ -1,0 +1,10 @@
+{
+  "id": "not-yet-valid",
+  "description": "nbf in the far future (2100)",
+  "category": "reject",
+  "token": "eyJhbGciOiJSUzI1NiIsImtpZCI6InRlc3Qta2V5LTEiLCJ0eXAiOiJhdCtqd3QifQ.eyJzdWIiOiJ1c2VyLTEyMyIsInRlbmFudF9pZCI6InRlbmFudC1hY21lIiwic2NvcGUiOiJvcmRlcnM6cmVhZCBvcmRlcnM6d3JpdGUiLCJyb2xlIjoibWVtYmVyIiwidmVyIjoxLCJpc3MiOiJodHRwczovL2F1dGgudGVzdC5leGFtcGxlLmNvbSIsImF1ZCI6ImFwaS50ZXN0LmV4YW1wbGUuY29tIiwiaWF0IjoxNzAwMDAwMDAwLCJleHAiOjQxMDI0NDQ4MDAsIm5iZiI6NDEwMjQ0NDgwMCwianRpIjoieC1uYmYifQ.Wp99wgQZeQ6aIBIMTbATiBz647LuLkNK9yOf9XRqjhJXfbaUsmzQrSDLY2Jh2sqFo3YIhCxqRfrwNk9Q5gplVh6ruAS9clhU8r2MnnELnPN0C-2-4uFNxUaHIJVCZ9XdVanC6UcQ5aHTVHZMFlJsxbyrphnJwx7pL1cQyn-7gQq53gko0H2BaasQqWYy99GZ2qnZb8UaCN2QQ3Fp8OJstxfONmNdd_8JBlloA4wxWRr702xkD-3L_lV7NGjU_W0MB3m2p82oInbUI2JzKDgApD15XKhLXoKObq-nJdLDsLdc0gjW-IuqNMISnkAsk8hkpDdcDBvL2eFWKdV1-gyN2g",
+  "expected": "reject",
+  "expected_reason": "token not yet valid",
+  "pipeline_step": "exp/nbf/iat",
+  "notes": ""
+}

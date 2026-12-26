@@ -1,0 +1,10 @@
+{
+  "id": "unknown-kid",
+  "description": "Correctly signed, but kid is not in the JWKS",
+  "category": "reject",
+  "token": "eyJhbGciOiJSUzI1NiIsImtpZCI6ImF0dGFja2VyLWtleS14eXoiLCJ0eXAiOiJhdCtqd3QifQ.eyJzdWIiOiJ1c2VyLTEyMyIsInRlbmFudF9pZCI6InRlbmFudC1hY21lIiwic2NvcGUiOiJvcmRlcnM6cmVhZCBvcmRlcnM6d3JpdGUiLCJyb2xlIjoibWVtYmVyIiwidmVyIjoxLCJpc3MiOiJodHRwczovL2F1dGgudGVzdC5leGFtcGxlLmNvbSIsImF1ZCI6ImFwaS50ZXN0LmV4YW1wbGUuY29tIiwiaWF0IjoxNzAwMDAwMDAwLCJleHAiOjQxMDI0NDQ4MDAsIm5iZiI6MTcwMDAwMDAwMCwianRpIjoieC1raWQifQ.81xXEq9qq9zxVVPCoePcx8muSopUH5_y21wRoalLEtqHa3Ywu4E6IuEzv5QujJNRmRNBmVtka82Ffi6epZvACDQCVy9SeoSjvUuStTS91QE8tj7HWHHambHfUeF_AHiLnjGywSTvnFP5CJZHJfbB73a5SuLxqufU6isA43h8dcCUR03xMrVVCRYeKoU9IsI4kIkzP_VeYUR6t-WTlRrlQf6kRi1fADA4EpuRfIQ706MOxUmniGqecOGUYgPJL0wciegNp5xXh51NQxzvzmNaVlsPZ5wEISWKxQid4FoK9aVZBt3p1x0hWRsTYGLMyZYYwskdBE9y0Fs9gCId0QjDnQ",
+  "expected": "reject",
+  "expected_reason": "no key matches kid after one forced refresh",
+  "pipeline_step": "kid lookup",
+  "notes": "Harness: rate-limit the refresh; a garbage-kid spray must not cause a fetch storm"
+}

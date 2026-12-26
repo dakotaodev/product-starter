@@ -1,0 +1,10 @@
+{
+  "id": "future-iat",
+  "description": "iat in the far future (clock-skew abuse)",
+  "category": "reject",
+  "token": "eyJhbGciOiJSUzI1NiIsImtpZCI6InRlc3Qta2V5LTEiLCJ0eXAiOiJhdCtqd3QifQ.eyJzdWIiOiJ1c2VyLTEyMyIsInRlbmFudF9pZCI6InRlbmFudC1hY21lIiwic2NvcGUiOiJvcmRlcnM6cmVhZCBvcmRlcnM6d3JpdGUiLCJyb2xlIjoibWVtYmVyIiwidmVyIjoxLCJpc3MiOiJodHRwczovL2F1dGgudGVzdC5leGFtcGxlLmNvbSIsImF1ZCI6ImFwaS50ZXN0LmV4YW1wbGUuY29tIiwiaWF0Ijo0MTAyNDQ0ODAwLCJleHAiOjQxMDI0NDQ4MDAsIm5iZiI6MTcwMDAwMDAwMCwianRpIjoieC1pYXQifQ.OWmg9sLAu9u3lwpsZ1Fo6QBg677tZ1voG62eCQxyFhk60av7bF6u-rHyW2KdcLNtkEY1l040ekSj_Ya75b_9DInIQGbVP17LkgEmYkWDgBkb91urZwBnNoezZ1jBDv5ailBjzr88jN5ge0w7Fhk1xkmcLkLEOds725DBNRtuOVOFqOa05tqcpmkavSYFFcuH4d95x3hWScf_44pLQPJge7n7Poij_H8QFAxtDiz8cE_z1msG8B2oByd0asn0Gmq02mLNEn0Y3YopkEYefvipkV5SePiuEdDiK94AjGtvp8zfrhqvSFEMoPvzOZqgvXD0G0PN97CMcNDXnBPUREj0wQ",
+  "expected": "reject",
+  "expected_reason": "issued in the future beyond skew leeway",
+  "pipeline_step": "exp/nbf/iat",
+  "notes": ""
+}

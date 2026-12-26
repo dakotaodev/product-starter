@@ -1,0 +1,10 @@
+{
+  "id": "alg-none",
+  "description": "Unsecured JWT (alg: none, empty signature)",
+  "category": "reject",
+  "token": "eyJhbGciOiJub25lIiwidHlwIjoiYXQrand0In0.eyJzdWIiOiJ1c2VyLTEyMyIsInRlbmFudF9pZCI6InRlbmFudC1hY21lIiwic2NvcGUiOiJvcmRlcnM6cmVhZCBvcmRlcnM6d3JpdGUiLCJyb2xlIjoibWVtYmVyIiwidmVyIjoxLCJpc3MiOiJodHRwczovL2F1dGgudGVzdC5leGFtcGxlLmNvbSIsImF1ZCI6ImFwaS50ZXN0LmV4YW1wbGUuY29tIiwiaWF0IjoxNzAwMDAwMDAwLCJleHAiOjQxMDI0NDQ4MDAsIm5iZiI6MTcwMDAwMDAwMCwianRpIjoibm9uZS0xIn0.",
+  "expected": "reject",
+  "expected_reason": "alg none is never in the allowlist",
+  "pipeline_step": "alg allowlist",
+  "notes": ""
+}

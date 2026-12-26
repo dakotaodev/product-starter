@@ -1,0 +1,21 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS256",
+      "kid": "test-key-1",
+      "n": "9-PtDzf7SzOCmau9eq82Dd2-XtpmXXiTUxMOKo2aR3dBIHsiDu4dwghNLe_O6sTmfUEZWQhWUu76Jr7SLu7ejq88FkRgTqK2GrDzayFvJ5ie8mahYB0ly5W0D49T1khBBeHTVRBxj3jqrrzpLPU8IZ8GaX0lCf6dlAddYAMf2uDYN8_56my-PpcL9bG8ua3iGseAAhInb8wPYCgXqsC1GtYMIrSgkdhznVK3E_O_lASu_rH_5HpLX0vkVOWZ7iYSGxpmPibebmU8va7_o0Sp92NSqYr_osQbrTQNbke5ptGHfgjzAGzzr_xGcL5WJ3q_ljRVu3kOcyHblKmFEqd14w",
+      "e": "AQAB"
+    },
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS256",
+      "kid": "test-key-2",
+      "n": "k8RRBf9cbKWey0VU1wxS1QoSHXrS1d8-Wuf3v_DXgUtVm7lutsk1Jl0h84QZEc2H8gtWFJ9ZElTBRqyox1kDMaf8vYKzHbgSOsq1SYXgeFjaTYtKLtrQvluJWZU77cs5sfTb4C0g8_adgIdgnvWPUSjb_As9nJZJrUNRv4_qGEHL6oIEmMZKiXGR4ROHPmhFjMVc27Kh82Pi5drhV7MhYW29VnToCFu6CkX_tBjYpq9AJPLJ4MFPHM7UNXGbU-atZrGDS-N6zgCvrP-CCUIsPQZVK1qdlWENfNGViE1rSyEaoNQHyTlqvTNpgEU8ArLHoz6jWne2lBziH_gQ4ljpWw",
+      "e": "AQAB",
+      "note": "rotation overlap: still published, no longer signs new tokens"
+    }
+  ]
+}

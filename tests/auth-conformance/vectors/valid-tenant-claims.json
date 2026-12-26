@@ -1,0 +1,10 @@
+{
+  "id": "valid-tenant-claims",
+  "description": "Valid token exercising the claims convention (tenant_id, scope, role, ver)",
+  "category": "accept",
+  "token": "eyJhbGciOiJSUzI1NiIsImtpZCI6InRlc3Qta2V5LTEiLCJ0eXAiOiJhdCtqd3QifQ.eyJzdWIiOiJ1c2VyLTEyMyIsInRlbmFudF9pZCI6InRlbmFudC1hY21lIiwic2NvcGUiOiJvcmRlcnM6ZGVsZXRlIiwicm9sZSI6ImFkbWluIiwidmVyIjoxLCJpc3MiOiJodHRwczovL2F1dGgudGVzdC5leGFtcGxlLmNvbSIsImF1ZCI6ImFwaS50ZXN0LmV4YW1wbGUuY29tIiwiaWF0IjoxNzAwMDAwMDAwLCJleHAiOjQxMDI0NDQ4MDAsIm5iZiI6MTcwMDAwMDAwMCwianRpIjoidi1jb252In0.lQcQM75133owVZR-a0IXnoGll10u7GnjF0E-NoDlci751RBlnm4OLbPBQsYjatJXULH2LMYyNDd89BTcrKy6zaskFEDR4rroxk_nuVowrWl1WHScX6PF91rW4US5rgkgV8UlOA5W2DcQTYPcDL99UaNLs201siPYSxn-9wnHeKNAQr-25X2ItFV9ykocbXI3F5AzJ0aVcNoCIBf8Uta-1vWqFp-5mNF7YQnQDwYyTugcizYohKtL87ZrAZ2oQ_yNBMD2H1-4EtFGiiWC1kSJi7nE2PBxR-7kpAebuMmG7qQMAchkpYpfcQUMNU8RPPzxLyM5A_zvZrtFAQUNfzig9Q",
+  "expected": "accept",
+  "expected_reason": "all checks pass",
+  "pipeline_step": "full pipeline",
+  "notes": ""
+}

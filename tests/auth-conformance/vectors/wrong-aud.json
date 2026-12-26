@@ -1,0 +1,10 @@
+{
+  "id": "wrong-aud",
+  "description": "Valid token, but audience is a different service",
+  "category": "reject",
+  "token": "eyJhbGciOiJSUzI1NiIsImtpZCI6InRlc3Qta2V5LTEiLCJ0eXAiOiJhdCtqd3QifQ.eyJzdWIiOiJ1c2VyLTEyMyIsInRlbmFudF9pZCI6InRlbmFudC1hY21lIiwic2NvcGUiOiJvcmRlcnM6cmVhZCBvcmRlcnM6d3JpdGUiLCJyb2xlIjoibWVtYmVyIiwidmVyIjoxLCJpc3MiOiJodHRwczovL2F1dGgudGVzdC5leGFtcGxlLmNvbSIsImF1ZCI6Im90aGVyLWFwaS50ZXN0LmV4YW1wbGUuY29tIiwiaWF0IjoxNzAwMDAwMDAwLCJleHAiOjQxMDI0NDQ4MDAsIm5iZiI6MTcwMDAwMDAwMCwianRpIjoieC1hdWQifQ.MvrPWPS_cAec6BDNOQdikktzE4hkKc4fjhOctFOD_P-HewFxqTHgxUcEKpojutJJMoPx7uUGTMFRWUlvcTuZ8Q7apk3ULFXbazK0IVhRa1wvP2wJz6LtrEcz6BArnOAqhAJq7wXOL4jDin6WRjuYphraPDBy_6d0bFIp46ZWwUV1jE9WcgwdgRW7S1UZI5MZggj9ugbpVP4S7RgSfPcTciIA0FyFOWlgwUQQ-Tb6MQKgvUYTowmKNxK0TgVH8cCnB0ft-ZYBhyyVWipwESvVf6pWSS4yW4-HCXxkScEoKLLLHnowusc1HcnQi4OHx7PWfL6412ADOBa0mRawwOs9QQ",
+  "expected": "reject",
+  "expected_reason": "aud does not match this service",
+  "pipeline_step": "aud",
+  "notes": ""
+}

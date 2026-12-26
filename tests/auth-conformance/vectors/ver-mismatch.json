@@ -1,0 +1,10 @@
+{
+  "id": "ver-mismatch",
+  "description": "Valid token, but ver claim does not match the stored version (revoked family)",
+  "category": "reject",
+  "token": "eyJhbGciOiJSUzI1NiIsImtpZCI6InRlc3Qta2V5LTEiLCJ0eXAiOiJhdCtqd3QifQ.eyJzdWIiOiJ1c2VyLTEyMyIsInRlbmFudF9pZCI6InRlbmFudC1hY21lIiwic2NvcGUiOiJvcmRlcnM6cmVhZCBvcmRlcnM6d3JpdGUiLCJyb2xlIjoibWVtYmVyIiwidmVyIjo5OTksImlzcyI6Imh0dHBzOi8vYXV0aC50ZXN0LmV4YW1wbGUuY29tIiwiYXVkIjoiYXBpLnRlc3QuZXhhbXBsZS5jb20iLCJpYXQiOjE3MDAwMDAwMDAsImV4cCI6NDEwMjQ0NDgwMCwibmJmIjoxNzAwMDAwMDAwLCJqdGkiOiJ4LXZlciJ9.PE0pKEZchlVer4nYjqVOnB7o48or54vziOqsxjbbk-cGCcI_CTnYrzNvyVKR0-Oc0HCjbCguLXjPZLqhoSKdL4iHqjuY_BanW-8CkBO_ffKLP5U7qeltJw5nlHIrZIv30bpTOstwGcOdFmxsyzEkcz0H932Meu-jWZfhrByvKLice_6TQaVYQ0Lxx-u7TDApS5KAHFTWP653Apzphg1K8OoBigDIPe2jUiaWsQ9zi_PRDqz1I9hKknzXMcHegjQ1gV52FcviizR1DKgrA-k_I-ppaxVmXIwSo6FMW5YiH7K1e2Cl0dwrvv_whhqQKMxOV40EADHYphqPcimVtLGIPw",
+  "expected": "reject",
+  "expected_reason": "ver mismatch with stored user version",
+  "pipeline_step": "ver (custom)",
+  "notes": ""
+}
